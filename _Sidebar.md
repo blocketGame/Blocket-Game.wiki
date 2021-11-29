@@ -9,5 +9,5 @@
   - Bosses
   - Dungeons
 
-- Class-Setups
+- [Class-Setups](https://github.com/HyFabi/Blocket/wiki/Blocket-Game-Content#class-setups)
 
