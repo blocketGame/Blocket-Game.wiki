@@ -13,10 +13,3 @@
 
 ***
 
-
-### Our Team 
-* Philipp Cserich
-* Fabian Maurutschek
-* Thomas Boigner
-* Bernhard Siegl
-* Timon Reiter
