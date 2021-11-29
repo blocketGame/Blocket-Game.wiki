@@ -1,4 +1,5 @@
 # Welcome to the **_OFFICIAL_** Blocket-Game Wiki!
+![](https://media.discordapp.net/attachments/887256218299670588/893399238887743508/unknown.png)
 
 >2D Sandbox adventure Game
 >Filled with Monsters Dungeons and various Worlds
