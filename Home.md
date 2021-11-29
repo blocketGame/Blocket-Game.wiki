@@ -8,7 +8,7 @@
 
 [⚪ Visit the Game-Content Here ⚪](https://github.com/HyFabi/Blocket/wiki/Blocket-Game-Content)
 
-🔴 Visit the Class-Setups Here 🔴
+[🔴 Visit the Class-Setups Here 🔴](https://github.com/HyFabi/Blocket/wiki/Blocket-Game-Content#class-setups)
 
 
 ***
