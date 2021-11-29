@@ -1,4 +1,4 @@
-# Welcome to the OFFICIAL Blocket-Game Wiki!
+# Welcome to the _OFFICIAL_ Blocket-Game Wiki!
 
 >2D Sandbox adventure Game
 >Filled with Monsters Dungeons and various Worlds
