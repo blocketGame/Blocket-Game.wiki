@@ -2,12 +2,12 @@
 
 - Game-Content
   
-  -- Items
-  -- Blocks
-  -- Armor
-  -- Weapons
-  -- Bosses
-  -- Dungeons
+  - Items
+  - Blocks
+  - Armor
+  - Weapons
+  - Bosses
+  - Dungeons
 
 - Class-Setups
 
