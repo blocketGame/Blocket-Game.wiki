@@ -1,9 +1,9 @@
 # Blocket-Content
 
-* Weapons
-* Armor
-* Items
-* Blocks
+* [Weapons](https://github.com/HyFabi/Blocket/wiki/Weapons)
+* [Armor](https://github.com/HyFabi/Blocket/wiki/Armor)
+* [Items]( https://github.com/HyFabi/Blocket/wiki/Items)
+* [Blocks](https://github.com/HyFabi/Blocket/wiki/Blocks)
 * Consumables
 
 -- Guide
