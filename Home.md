@@ -6,7 +6,7 @@
 
 ***
 
-⚪ Visit the Game-Content Here ⚪
+[⚪ Visit the Game-Content Here ⚪](https://github.com/HyFabi/Blocket/wiki/Blocket-Game-Content)
 
 🔴 Visit the Class-Setups Here 🔴
 
