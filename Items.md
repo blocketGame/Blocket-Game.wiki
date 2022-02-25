@@ -1,3 +1,19 @@
 # Items
 
-### [TODO]
+### ![Stick](https://user-images.githubusercontent.com/59655496/155810599-91dc4de2-13d8-4fb5-80a3-9491afc5ce91.png) Stick
+
+#### Crafting Recipe
+
+???????
+
+#### Description 
+This casual material can be used as a weapon but more importantly you should look out for crafting recipes that include it.
+
+### ![Eisenbarren](https://user-images.githubusercontent.com/59655496/155811057-866ba6b0-576a-4f7d-8037-20115114fb4a.png) Iron
+
+#### Crafting Recipe
+
+???????
+
+#### Description 
+In the ancient times of Blocket these Iron bars could be found on the overground , nowadays it appears that you can't find it on the overworld.
