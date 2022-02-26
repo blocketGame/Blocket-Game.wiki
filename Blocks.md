@@ -34,5 +34,7 @@ The valuable Perl hidden in Sand-like blocks.
 
 #### Spawn Area
 __Biom__ - _On-ground Desert_
+
+__Frequency__ - _5%_
  
 ***
