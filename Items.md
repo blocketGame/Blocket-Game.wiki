@@ -26,4 +26,13 @@ In the ancient times of Blocket these Iron bars could be found on the overground
 _None Craftable_
 
 #### Description 
-The desert has eaten them up ages ago , maybe you can find some if you seek out and search!
+The desert has eaten them up ages ago , maybe you can find some if you seek out into the vast deserted environments!
+
+### ![Wurzel](https://user-images.githubusercontent.com/59655496/155851231-9f2d9afa-a4da-4b63-a99e-bc0024fa44fd.png) Root
+
+#### Crafting Recipe
+
+_None Craftable_
+
+#### Description
+Baby trees are made by planting roots.
